@@ -1,0 +1,129 @@
+/*
+  Author: Richard Rowe - richard_rowe@student.uml.edu
+  Course: COMP 4610 – GUI I
+  Assignment: HW3 – Creating an Interactive Dynamic Table
+  Description: Styles the layout, form, and generated table with scrollable
+               container and sticky headers for better readability.
+  Date: October 2025
+*/
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f8f9fa;
+    margin: 30px;
+}
+
+h1 {
+    color: #333;
+}
+
+h2 {
+    color: #444;
+    margin-bottom: 10px;
+}
+
+form {
+    display: inline-block;
+    text-align: left;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+    font-weight: bold;
+}
+
+input {
+    width: 120px;
+    padding: 5px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+.table-container {
+  max-height: 400px;
+  max-width: 90%;
+  margin: 20px auto;
+  overflow: auto;
+  border: 2px solid #444;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+/* make table clean and evenly spaced */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 15px;
+}
+
+/* header cells */
+th {
+  background-color: #0d6efd;
+  color: #ffffff;
+  border: 1px solid #888;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* first column header */
+td:first-child, th:first-child {
+  position: sticky;
+  left: 0;
+  background-color: #f0f0f0;
+  font-weight: bold;
+  color: #222;
+  z-index: 1;
+}
+
+/* table data cells */
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+/* alternating row colors for better readability */
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:nth-child(odd) {
+  background-color: #eaf1fb;
+}
+
+/* hover highlight for clarity */
+td:hover {
+  background-color: #ffe58a;
+}

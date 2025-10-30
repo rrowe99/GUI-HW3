@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--
+  Author: Richard Rowe - richard_rowe@student.uml.edu
+  Course: COMP 4610 – GUI I
+  Assignment: HW3 – Creating an Interactive Dynamic Table
+  Description: Generates a multiplication table dynamically using user input for
+               row and column ranges.
+  Date: October 2025
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Multiplication Table </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Interactive Multiplication Table Generator</h1>
+
+    <!-- Section: User input form -->
+    <section id="form-section">
+        <h2>Please enter the table ranges</h2>
+        <form id="tableForm">
+            <div class="input-group">
+                <label for="hStart">Minimum Column Value:</label>
+                <input type="number" id="hStart" required />
+            </div>
+            
+            <div class="input-group">
+                <label for="hEnd">Maximum Column Value:</label>
+                <input type="number" id="hEnd" required />
+            </div>
+
+            <div class="input-group">
+                <label for="vStart">Minimum Row Value:</label>
+                <input type="number" id="vStart" required />
+            </div>
+
+            <div class="input-group">
+                <label for="vEnd">Maximum Row Value:</label>
+                <input type="number" id="vEnd" required />
+            </div>
+            
+            <button type="submit">Submit</button>
+        </form>
+        
+        <p id="errorMsg" class="error"></p>
+    </section>
+    
+    <!-- Section: Dynamic table output -->
+    <section id="table-section">
+        <div id="tableContainer" class="table-container"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
